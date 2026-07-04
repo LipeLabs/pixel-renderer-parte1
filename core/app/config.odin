@@ -1,0 +1,8 @@
+package application
+
+TARGET_FPS :: u32(60)
+TARGET_FRAME_MS :: u32(1000) / TARGET_FPS
+
+WINDOW_WIDTH : i32 = 800
+WINDOW_HEIGHT : i32 = 600
+
