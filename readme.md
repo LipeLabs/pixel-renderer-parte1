@@ -80,4 +80,6 @@ Contribuições, sugestões e discussões são sempre bem-vindas.
 
 ## Licença
 
-Sinta-se à vontade para estudar, modificar e utilizar este projeto da maneira como desejar. Espero que goste!
+Sinta-se à vontade para estudar, modificar e utilizar este projeto da maneira como desejar. 
+
+Espero que goste!
