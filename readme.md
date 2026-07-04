@@ -2,7 +2,9 @@
 
 Um pequeno renderizador 3D feito do zero em **Odin + SDL2**, acompanhando minha jornada de aprendizado em computação gráfica.
 
-> ⚠️ Este projeto representa apenas a **Parte 1** da série. O objetivo deste repositório é mostrar exatamente o estado do renderizador apresentado no vídeo, sem código das próximas etapas.
+![Demonstração do Renderizador](./assets/gif.gif)
+
+> ⚠️ Este projeto representa apenas a **Parte 1** da série.
 
 ## O que este projeto faz
 
@@ -14,18 +16,6 @@ Atualmente o renderizador consegue:
 * Aplicar transformações básicas (posição, rotação e escala)
 * Projetar vértices 3D em uma tela 2D
 * Renderizar modelos utilizando **wireframes**
-
-Nesta etapa **não há**:
-
-* Rasterização de triângulos
-* Preenchimento de polígonos
-* Z-Buffer
-* Iluminação
-* Texturas
-* Clipping
-* Shaders
-
-Tudo isso será desenvolvido nas próximas partes.
 
 ---
 
@@ -45,27 +35,6 @@ A ideia é aprender, na prática, como um renderizador funciona internamente, im
 
 ---
 
-## Estrutura
-
-```text
-core/
-    app/
-    assets/
-    renderer/
-    transform/
-    utils/
-
-game/
-    world/
-
-assets/
-    models/
-```
-
-Procurei manter o código relativamente modular para facilitar a evolução nas próximas etapas.
-
----
-
 ## Compilando
 
 É necessário possuir:
@@ -79,7 +48,11 @@ Depois basta executar:
 odin build .
 ```
 
-ou utilizar as tasks do VSCode presentes no repositório.
+ou
+
+```bash
+odin run .
+```
 
 ---
 
@@ -91,22 +64,7 @@ Este repositório acompanha o vídeo:
 
 Caso queira entender cada etapa da implementação, recomendo assistir ao vídeo, onde explico todo o processo.
 
----
-
-## Próximas partes
-
-A continuação desta série será feita em novos repositórios, cada um representando uma etapa importante da construção do renderizador.
-
-Alguns dos próximos assuntos incluem:
-
-* Rasterização de triângulos
-* Back-face culling
-* Z-Buffer
-* Flat Shading
-* Texturas
-* Clipping
-* Perspectiva correta
-* Pipeline gráfico completo
+(Video em produção)
 
 ---
 
@@ -122,4 +80,4 @@ Contribuições, sugestões e discussões são sempre bem-vindas.
 
 ## Licença
 
-Sinta-se à vontade para estudar, modificar e utilizar este projeto como referência para seus próprios estudos em computação gráfica.
+Sinta-se à vontade para estudar, modificar e utilizar este projeto da maneira como desejar. Espero que goste!
